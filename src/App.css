@@ -1,0 +1,82 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+
+.title {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  white-space: nowrap;
+}
+
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.tabs span {
+  cursor: pointer;
+}
+
+.tabs .active {
+  border-bottom: 2px solid #2563eb;
+}
+
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  text-align: left;
+}
+
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+
+.coupon-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+
+h3 {
+  color: green;
+}
